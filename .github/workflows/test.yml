@@ -111,7 +111,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -255,7 +255,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -462,7 +462,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -592,7 +592,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}', 'tar') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -659,7 +659,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}', '9p') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -759,7 +759,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -862,7 +862,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Hurd
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -951,7 +951,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in Hurd
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -999,7 +999,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1116,7 +1116,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -1176,7 +1176,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -1254,7 +1254,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -1313,7 +1313,7 @@ jobs:
     - name: Test in Hurd
       if: ${{ contains(fromJSON('{"x86_64":["rsync","scp","nfs","tar"],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":["rsync","scp","nfs","tar"],"loongarch64":[],"armv7":[]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         mem: 4096
         debug: true
@@ -1385,7 +1385,7 @@ jobs:
     - name: Test in Hurd
       id: testerr
       continue-on-error: true
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1431,7 +1431,7 @@ jobs:
     - name: Test in Hurd
       id: testpass
       continue-on-error: true
-      uses: vmactions/hurd-vm@4e79db2dd4cf662aea24470dedd906f9d29959ed
+      uses: vmactions/hurd-vm@8474543718c09708b696372fdd0f6ad0b8132da8
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
